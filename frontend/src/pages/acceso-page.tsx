@@ -93,14 +93,34 @@ export function AccesoPage() {
             <CardTitle className="font-heading text-[22px] font-bold text-[#0F172A]">
               Ingresar con mi cuenta
             </CardTitle>
+<<<<<<< HEAD
             <CardDescription className="text-[14px] leading-normal font-medium">
               Estará disponible en una versión futura para asociar el historial
               a tu usuario y retomarlo entre dispositivos.
+||||||| 63a87d9
+            <CardDescription className="text-sm leading-6">
+              Estará disponible en una versión futura para guardar tu trabajo y
+              retomarlo después.
+=======
+            <CardDescription className="text-[14px] leading-normal font-medium">
+              Estará disponible en una versión futura para guardar tu trabajo y
+              retomarlo después.
+>>>>>>> origin/main
             </CardDescription>
           </CardHeader>
+<<<<<<< HEAD
           <CardContent className="flex w-full flex-1 flex-col justify-between gap-6 p-0">
             <ul className="space-y-3 text-[14px] leading-normal font-medium text-muted-foreground">
               <li>• Historial propio, no compartido</li>
+||||||| 63a87d9
+          <CardContent className="space-y-5">
+            <ul className="space-y-2 text-sm text-muted-foreground">
+              <li>• Historial de análisis</li>
+=======
+          <CardContent className="flex w-full flex-1 flex-col justify-between gap-6 p-0">
+            <ul className="space-y-3 text-[14px] leading-normal font-medium text-muted-foreground">
+              <li>• Historial de análisis</li>
+>>>>>>> origin/main
               <li>• Retomar trabajos pendientes</li>
               <li>• Preferencias guardadas</li>
             </ul>
