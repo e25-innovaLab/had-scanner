@@ -8,11 +8,11 @@ Herramienta de accesibilidad para documentos docentes (VERA).
 had-scanner/
 ├── frontend/          # Vite + React + TypeScript + Tailwind
 ├── backend/           # FastAPI + Docker
-├── docs/              # architecture, deploy
+├── docs/              # architecture, deploy, qa
 └── .github/           # Configuración de la org
 ```
 
-Docs: [`docs/architecture.md`](./docs/architecture.md) · [`docs/deploy.md`](./docs/deploy.md)
+Docs: [`docs/architecture.md`](./docs/architecture.md) · [`docs/deploy.md`](./docs/deploy.md) · [`docs/qa.md`](./docs/qa.md)
 
 ## Stack
 

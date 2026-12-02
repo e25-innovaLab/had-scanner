@@ -24,3 +24,4 @@
 ## Docs relacionadas
 - Deploy y env: [deploy.md](./deploy.md)
 - UI detalle: `frontend/readme/`
+- QA (pruebas manuales): [qa.md](./qa.md)
