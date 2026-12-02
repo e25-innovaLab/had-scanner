@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Input } from '@/components/ui/input';
 import { cn } from '@/lib/utils';
 
-const DEMO_EXTENSIONS = ['.pdf', '.doc', '.docx', '.ppt', '.pptx'];
+const DEMO_EXTENSIONS = ['.pdf'];
 const PDF_ONLY_EXTENSIONS = ['.pdf'];
 const MAX_BYTES = 50 * 1024 * 1024; // 50 MB
 
@@ -25,7 +25,7 @@ export function UploadPanel({
   pdfOnly = false,
 }: {
   onSelectionChange?: (selection: UploadSelection) => void;
-  /** Camino API real: solo PDF, sin pestaña “Pegar texto”. */
+  /** Camino API real: PDF y texto. */
   pdfOnly?: boolean;
 } = {}) {
   const acceptExtensions = pdfOnly ? PDF_ONLY_EXTENSIONS : DEMO_EXTENSIONS;
@@ -75,7 +75,7 @@ export function UploadPanel({
       setFileError(
         pdfOnly
           ? `No se pudo cargar «${file.name}». En API real solo se acepta PDF.`
-          : `No se pudo cargar «${file.name}». El formato no es compatible (PDF, Word o PowerPoint). Probá otro archivo o pegá el texto en la pestaña «Pegar texto».`
+          : `No se pudo cargar «${file.name}». El formato no es compatible (PDF). Probá otro archivo o pegá el texto en la pestaña «Pegar texto».`
       );
       setSelectedFile(null);
       notify({ file: null });
@@ -250,7 +250,7 @@ export function UploadPanel({
                 <p className="text-[14px] font-medium text-muted-foreground">
                   {pdfOnly
                     ? 'Solo PDF — máx. 50 MB'
-                    : 'PDF, Word, PowerPoint — máx. 50 MB'}
+                    : 'PDF — máx. 50 MB'}
                 </p>
               </div>
 
@@ -294,7 +294,7 @@ export function UploadPanel({
               </div>
 
               <p className="mt-1 text-xs font-medium text-muted-foreground/80">
-                Formatos compatibles: .pdf, .docx, .doc, .pptx, .ppt
+                Formatos compatibles: .pdf
               </p>
             </CardContent>
           </Card>

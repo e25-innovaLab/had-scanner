@@ -8,8 +8,8 @@ export function ConfiguracionPage() {
           Configuración
         </h1>
         <p className="max-w-2xl text-[14px] leading-normal font-medium text-muted-foreground">
-          Estás usando VERA sin cuenta. Estos datos no se conservan al cerrar la
-          sesión.
+          Estás usando VERA sin cuenta. Estas preferencias se usan en este
+          navegador; con una cuenta van a poder guardarse de forma personal.
         </p>
       </header>
       <SettingsForm />

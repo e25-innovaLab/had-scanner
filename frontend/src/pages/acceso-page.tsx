@@ -1,4 +1,4 @@
-import { Check, Clock } from "lucide-react";
+import { Check } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { VeraLogo } from "@/components/shell/vera-logo";
 import { Button } from "@/components/ui/button";
@@ -69,9 +69,10 @@ export function AccesoPage() {
                 <Check className="mt-0.5 size-4 shrink-0 text-vera-mark-lime" />
                 Descargar informes y material adaptado
               </li>
-              <li className="flex items-start gap-2.5 text-muted-foreground">
-                <Clock className="mt-0.5 size-4 shrink-0" />
-                El trabajo no se guarda al cerrar la sesión
+              <li className="flex items-start gap-2.5">
+                <Check className="mt-0.5 size-4 shrink-0 text-vera-mark-lime" />
+                Los PDF que subís quedan en el historial de carga para
+                reutilizarlos
               </li>
             </ul>
             <Button
@@ -123,9 +124,9 @@ export function AccesoPage() {
             Antes de empezar
           </CardTitle>
           <CardDescription className="text-[14px] leading-normal font-medium">
-            El contenido se envía a un servicio externo de IA para el análisis.
-            Los archivos se eliminan después del procesamiento. No incluyas
-            datos personales de estudiantes.
+            El contenido se envía a un servicio de IA para el análisis. Los
+            materiales que cargás pueden quedar en el historial de la app para
+            reutilizarlos. No incluyas datos personales de estudiantes.
           </CardDescription>
           <Dialog>
             <DialogTrigger
@@ -152,10 +153,10 @@ export function AccesoPage() {
                   barreras y proponer adaptaciones.
                 </p>
                 <p>
-                  Los archivos subidos se usan para el análisis y se eliminan
-                  después del procesamiento. En el modo sin cuenta, el trabajo
-                  no se guarda en la nube ni entre dispositivos: vive en esta
-                  sesión del navegador.
+                  Los archivos subidos se usan para el análisis. Los PDF
+                  originales pueden quedar disponibles en el historial de carga
+                  para analizarlos de nuevo. El progreso de un análisis en curso
+                  vive en este navegador: si cerrás la pestaña, podés perderlo.
                 </p>
                 <p>
                   No incluyas datos personales de estudiantes ni información

@@ -155,7 +155,6 @@ export function CargarStep() {
   return (
     <>
       <UploadPanel
-        pdfOnly={false}
         onSelectionChange={({
           file: nextFile,
           text: nextText,

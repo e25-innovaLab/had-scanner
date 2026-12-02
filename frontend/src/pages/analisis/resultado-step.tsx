@@ -302,8 +302,8 @@ export function ResultadoStep() {
             </DialogTitle>
             <DialogDescription className="text-sm leading-6 text-muted-foreground">
               {usesBackendApi
-                ? "Vas a volver al inicio. Las propuestas y decisiones permanecen guardadas en el backend."
-                : "Estás usando VERA sin cuenta: al finalizar se borran el material adaptado y el informe. Si todavía no los descargaste, volvé y descargalos antes de salir."}
+                ? "Vas a volver al inicio. Los PDF que subiste siguen en el historial de carga. Si ya generaste el material adaptado, asegurate de haberlo descargado."
+                : "Si todavía no descargaste el material adaptado y el informe, volvé y descargalos antes de salir."}
             </DialogDescription>
           </DialogHeader>
           <DialogFooter className="gap-2 sm:justify-between">
